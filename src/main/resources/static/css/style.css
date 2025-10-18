@@ -1,0 +1,40 @@
+.game_label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    
+    
+    -fx-padding: 10px;
+    
+    
+}
+
+.button {
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+}
+
+
+.restart_button {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    
+    
+    
+    
+    -fx-padding: 10px;
+    
+    
+    -fx-border-width: 2px;
+    -fx-cursor: hand;
+    
+}
+
+.card_button:hover {
+    -fx-border-color: #ff8000; /* Darker blue on hover */
+    -fx-cursor: hand;
+}
+
+.card_button:pressed {
+    -fx-background-color: #ff8040; /* Even darker when pressed */
+}
+
